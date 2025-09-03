@@ -242,8 +242,6 @@ This plugin is licensed under the GPL v2 or later.
 
 ## Credits
 
-Developed by the WebOccult team.
+Developed by Ronak Hapaliya.
 
 ---
-
-**Note**: This plugin replaces the previous BDC-specific implementation with a generic, reusable product library system suitable for any business or organization. 

@@ -1,10 +1,10 @@
 <?php
 /**
  * Plugin Name: Product Library
- * Plugin URI: https://weboccult.com
+ * Plugin URI: https://github.com/Ronak3899/product-library-quotation
  * Description: A comprehensive product library with custom post types, taxonomies, AJAX filtering, and quote request system.
  * Version: 1.0.0
- * Author: WebOccult team
+ * Author: Ronak Hapaliya
  * License: GPL v2 or later
  */
 
